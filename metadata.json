@@ -1,0 +1,8 @@
+{
+  "name": "Remix PetakGrid Studio",
+  "description": "Digital grid notebook canvas for freehand drawing, X-O-* cell stamping with tint colors, text \u0026 image notes, and export to PNG, PDF, and Excel/CSV sheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
